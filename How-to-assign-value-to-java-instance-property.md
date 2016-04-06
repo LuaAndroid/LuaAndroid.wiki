@@ -1,7 +1,7 @@
 ## How to assign value to java instance property in lua script
 
 
-Q: The last line in the following code segment will cause crash in Android Application. 
+Q: The last line in the following code snippet will cause crash in Android Application. 
 
 `local layoutParamsClazz = luajava.bindClass("android.widget.LinearLayout$LayoutParams")
 local layoutParams = luajava.newInstance("android.widget.LinearLayout$LayoutParams",
